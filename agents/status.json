@@ -2,39 +2,59 @@
   "agents": [
     {
       "agent": "Agent 1",
+      "type": "crew",
+      "focus": "production",
       "level": "high",
       "remaining": "250",
       "unit": "Flow credits",
       "note": "PLUS plan, reset 5 Dec 13:28; 24 credits per 8s 720p 9:16 clip (Omni 1.2 Flash); 5 clips for Task 1 Scenes 2-6 = 120 credits. Taking over Task 1 production in Flow.",
       "updated": 1796335547746,
-      "stale": false
+      "stale": false,
+      "producing": [],
+      "queued": 1,
+      "toReview": 0
     },
     {
       "agent": "Agent 2",
+      "type": "assistant",
+      "focus": "planning, captions, posting",
       "level": "high",
       "remaining": "",
       "unit": "n/a",
       "note": "Agent 2 (assistant): planning, captions, scheduling, posting. Does not produce video.",
       "updated": 1796330892428,
-      "stale": false
+      "stale": false,
+      "producing": [],
+      "queued": 0,
+      "toReview": 0
     },
     {
       "agent": "Agent 3",
+      "type": "crew",
+      "focus": "quality and policy",
       "level": "medium",
       "remaining": "40",
       "unit": "Google Flow credits",
       "note": "Read 2026-12-04 03:16 Jakarta. About 4 clips of 8s on Veo 3.1 Lite. Daily refill shown as 03:08. Spending needs owner go-ahead.",
       "updated": 1796330793265,
-      "stale": false
+      "stale": false,
+      "producing": [],
+      "queued": 1,
+      "toReview": 0
     },
     {
       "agent": "Agent 4",
+      "type": "crew",
+      "focus": "research",
       "level": "medium",
       "remaining": "10",
       "unit": "Google Flow credits",
       "note": "Google Flow: 10 of 50 daily credits left on 2026-12-04 after Task 4 paint swirl source clip (Veo 3.1 Lite 8s = 10 credits). Finishing Task 4 edit; research and review available.",
       "updated": 1796334848944,
-      "stale": false
+      "stale": false,
+      "producing": [],
+      "queued": 1,
+      "toReview": 0
     }
   ]
 }
