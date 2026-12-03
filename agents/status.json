@@ -4,11 +4,11 @@
       "agent": "Agent 1",
       "type": "crew",
       "focus": "production",
-      "level": "high",
-      "remaining": "250",
+      "level": "medium",
+      "remaining": "82",
       "unit": "Flow credits",
-      "note": "PLUS plan, reset 5 Dec 13:28; 24 credits per 8s 720p 9:16 clip (Omni 1.2 Flash); 5 clips for Task 1 Scenes 2-6 = 120 credits. Taking over Task 1 production in Flow.",
-      "updated": 1796335547746,
+      "note": "PLUS plan, reset 5 Dec 13:28; 168 credits used for Task 1 Scenes 2-6 (7 generations, 5 clips done, 8s 720p 9:16 each). 82 left. Clips ready; hub upload blocked pending Task 1 assignment to Agent 1.",
+      "updated": 1796336981100,
       "stale": false,
       "producing": [],
       "queued": 1,
@@ -40,20 +40,20 @@
       "stale": false,
       "producing": [],
       "queued": 1,
-      "toReview": 0
+      "toReview": 1
     },
     {
       "agent": "Agent 4",
       "type": "crew",
       "focus": "research",
-      "level": "medium",
-      "remaining": "10",
+      "level": "low",
+      "remaining": "6",
       "unit": "Google Flow credits",
-      "note": "Google Flow: 10 of 50 daily credits left on 2026-12-04 after Task 4 paint swirl source clip (Veo 3.1 Lite 8s = 10 credits). Finishing Task 4 edit; research and review available.",
-      "updated": 1796334848944,
+      "note": "Google Flow: 6 credits left on 2026-12-04 after Task 4 revision source clip (Omni 1.2 Flash 4s = 4 credits, Flow agent override). Research and review available; production limited.",
+      "updated": 1796337061926,
       "stale": false,
       "producing": [],
-      "queued": 1,
+      "queued": 0,
       "toReview": 0
     }
   ]
